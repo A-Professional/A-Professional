@@ -32,7 +32,7 @@
 
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
-| CompTia A+ |  | [Verify](https://www.credly.com/badges/1b258171-b33a-4b0f-872f-4d25f53f116a/public_url) | <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="1b258171-b33a-4b0f-872f-4d25f53f116a" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script> |
+| CompTia A+ |  | [Verify](https://www.credly.com/badges/1b258171-b33a-4b0f-872f-4d25f53f116a/public_url) | — |
 | CompTia Network+ |  | [Verify](https://www.credly.com/badges/3d12df6c-583b-4b53-89a3-07a2fda1c5fa/public_url) | — |
 | CompTia CIOS |  | [Verify](https://www.credly.com/badges/53ee3a79-5884-402d-9835-03133d20afe0/public_url) | — |
 
