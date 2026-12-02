@@ -4,9 +4,9 @@
 
 <img src="https://github.com/A-Professional.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-# Hi there, I'm James Yount
+# Hi there, I'm James
 
-**James Yount**
+**James**
 
 *IT Professional*
 
