@@ -41,42 +41,42 @@
 ## Course Portfolio
 
 <details>
-<summary><strong>Course 1: Networking I</strong></summary>
+<summary><strong>Course 1: CompTia A+ Core 1</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
+<summary><strong>Course 2: CompTia A+ Core 2</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 3: Operating Systems I</strong></summary>
+<summary><strong>Course 3: CompTia Network+</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 4: Security I</strong></summary>
+<summary><strong>Course 4: CompTia Security+</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 5: Server I</strong></summary>
+<summary><strong>Course 5: CompTia CySA+</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 6: Networking & Security I</strong></summary>
+<summary><strong>Course 6: TBD</strong></summary>
 
 *No labs added yet.*
 
